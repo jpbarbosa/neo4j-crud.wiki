@@ -133,7 +133,7 @@ export * from './People';
 export * from './relationships';
 ```
 
-### Create people sample
+### Create People Sample
 
 ```bash
 code ./packages/shared/src/sampleData/people.ts
@@ -160,7 +160,7 @@ code ./packages/shared/src/sampleData/index.ts
 export * from './people';
 ```
 
-### Update movies sample
+### Update Movies Sample
 
 ```bash
 code ./packages/shared/src/sampleData/movies.ts

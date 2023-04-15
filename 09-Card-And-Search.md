@@ -1,6 +1,6 @@
 # Card And Search
 
-### Download movies images
+### Download Movies Images
 
 ```bash
 mkdir -p ./packages/web/public/img/movies
@@ -12,7 +12,7 @@ mkdir -p ./packages/web/public/img/movies
   | xargs -n 1 wget -N)
 ```
 
-### Image file names
+### Image File Names
 
 ```bash
 code ./packages/web/src/utils/fileNameFromString.ts

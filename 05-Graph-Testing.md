@@ -142,7 +142,7 @@ export const ignoreId = <T extends ObjectWithId>(obj: T): T => {
 };
 ```
 
-### Movies sample
+### Movies Sample
 
 ```bash
 code ./packages/shared/src/sampleData/movies.ts
@@ -251,7 +251,7 @@ describe('graph.movies', () => {
 });
 ```
 
-### Run tests
+### Run Tests
 
 ```bash
 nx test graph

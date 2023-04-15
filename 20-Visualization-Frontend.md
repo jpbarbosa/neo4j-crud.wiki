@@ -1,12 +1,12 @@
 # Visualization Frontend
 
-### Install the required packages
+### Install Required Packages
 
 ```bash
 npm install react-graph-vis
 ```
 
-### Allow Global to Vite
+### Allow Global To Vite
 
 ```bash
 code ./vite.config.ts

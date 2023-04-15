@@ -64,7 +64,7 @@ export const moviesController = {
 };
 ```
 
-### Test the new operations
+### Test New Operations
 
 ```bash
 open "http://localhost:3333/movies?search=Top%20Gun"

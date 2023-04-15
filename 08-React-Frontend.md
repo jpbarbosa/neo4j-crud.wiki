@@ -1,12 +1,12 @@
 # React Frontend
 
-### Install required packages
+### Install Required Packages
 
 ```bash
 npm install axios react-hook-form react-query
 ```
 
-### Remove unused files
+### Remove Unused Files
 
 ```bash
 rm ./packages/web/src/styles.scss
@@ -14,7 +14,7 @@ rm ./packages/web/src/app/app.module.scss
 rm ./packages/web/src/app/nx-welcome.tsx
 ```
 
-### Download required assets
+### Download Required Assets
 
 ```bash
 mkdir -p ./packages/web/src/styles

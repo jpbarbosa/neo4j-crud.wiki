@@ -1,6 +1,6 @@
 # Movies People Frontend
 
-### Add people to Movie list
+### Add People To Movie List
 
 ```bash
 code ./packages/web/src/pages/movies/List/Item.tsx
@@ -83,7 +83,7 @@ export const People: React.FC<PeopleProps> = ({
 };
 ```
 
-### Add people to Movie form
+### Add People To Movie Form
 
 ```bash
 code ./packages/web/src/pages/movies/Form/index.tsx

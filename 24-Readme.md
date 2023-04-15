@@ -42,19 +42,19 @@ docker run \
 cp .env.example .env
 ```
 
-### Run the app
+### Run The App
 
 ```bash
 nx run-many --target=serve --all
 ```
 
-### Run end-to-end tests
+### Run End-To-End Tests
 
 ```bash
 nx run-many --target=e2e --all
 ```
 
-### Run graph unit tests
+### Run Graph Unit Tests
 
 ```bash
 nx test graph

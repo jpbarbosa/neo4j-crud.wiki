@@ -117,7 +117,7 @@ describe('graph.movies', () => {
 });
 ```
 
-### Run tests
+### Run Tests
 
 ```bash
 nx test graph

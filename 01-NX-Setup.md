@@ -74,7 +74,7 @@ code ./tsconfig.base.json
 nx run-many --target=serve --all
 ```
 
-### Test API and Web Applications
+### Test API And Web Applications
 
 ```bash
 open http://localhost:3333/api

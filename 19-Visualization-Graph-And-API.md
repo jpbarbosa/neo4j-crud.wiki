@@ -1,6 +1,6 @@
 # Visualization Graph and API
 
-### Install the required packages
+### Install Required Packages
 
 ```bash
 npm install vis-network

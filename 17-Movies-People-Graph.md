@@ -22,7 +22,7 @@ export const _return = `
 `;
 ```
 
-### Add people to getAll
+### Add People To getAll
 
 ```bash
 code ./packages/graph/src/movies/queries/getAll.ts
@@ -47,7 +47,7 @@ export const getAll = `
 `;
 ```
 
-### Add people to getById
+### Add People To getById
 
 ```bash
 code ./packages/graph/src/movies/queries/getById.ts
@@ -63,7 +63,7 @@ export const getById = `
 `;
 ```
 
-### Add people to create
+### Add People To create
 
 ```bash
 code ./packages/graph/src/movies/queries/create.ts
@@ -114,7 +114,7 @@ export const create = `
 `;
 ```
 
-### Add people to update
+### Add People To update
 
 ```bash
 code ./packages/graph/src/movies/queries/update.ts

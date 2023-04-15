@@ -27,7 +27,7 @@
 1. [End-To-End Tests](23-End-To-End-Tests)
 1. [Readme](24-Readme)
 
-### Files structure
+### Files Structure
 
 ```
 ├── dist

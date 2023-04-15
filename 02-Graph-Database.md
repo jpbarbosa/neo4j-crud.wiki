@@ -1,6 +1,6 @@
 # Graph Database
 
-### Start local Neo4j with Docker
+### Start Local Neo4j With Docker
 
 ```bash
 docker run \
@@ -14,7 +14,7 @@ docker run \
     neo4j
 ```
 
-### Load movies data into Neo4j
+### Load Movies Data Into Neo4j
 
 ```bash
 cypher-shell "CALL apoc.example.movies()"
