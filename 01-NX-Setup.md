@@ -1,51 +1,5 @@
 # NX Setup
 
-### Files structure
-
-```
-├── dist
-├── node_modules
-├── packages
-│   ├── api (Express Backend)
-│   │   ├── src
-│   │   │   ├── config
-│   │   │   ├── controllers
-│   │   │   ├── middlewares
-│   │   │   ├── routes
-│   │   │   └── main.ts
-│   ├── api-e2e
-│   ├── graph (Neo4j Graph)
-│   │   ├── src
-│   │   │   ├── movies
-│   │   │   ├── people
-│   │   │   ├── shortestPath
-│   │   │   ├── utils
-│   │   │   ├── visualization
-│   │   │   └── index.ts
-│   ├── shared (Common Files)
-│   │   ├── src
-│   │   │   ├── lib
-│   │   │   ├── sampleData
-│   │   │   ├── types
-│   │   │   ├── utils
-│   │   │   └── index.ts
-│   ├── web (React Frontend)
-│   │   ├── src
-│   │   │   ├── api
-│   │   │   ├── app
-│   │   │   ├── components
-│   │   │   ├── hooks
-│   │   │   ├── pages
-│   │   │   ├── styles
-│   │   │   ├── utils
-│   │   │   └── main.tsx
-│   └── web-e2e
-├── tools
-├── .gitignore
-├── package.json
-└── README.md
-```
-
 ### Install NX Globally
 
 ```bash
