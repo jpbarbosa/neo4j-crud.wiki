@@ -82,6 +82,19 @@ open "http://localhost:3333/movies?search=Top%20Gun"
 ]
 ```
 
+### Postman
+
+<table>
+  <tr>
+    <td>Create</td>
+    <td>Search</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./images/api-crud-postman-create.png"></td>
+    <td width="50%"><img src="./images/api-crud-postman-search.png"></td>
+  </tr>
+</table>
+
 ### Commit
 
 ```bash
